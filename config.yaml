@@ -1,0 +1,23 @@
+assets:
+  - symbol: "aapl.us"
+    name: "AAPL"
+  - symbol: "msft.us"
+    name: "MSFT"
+  - symbol: "spy.us"
+    name: "SPY"
+
+stooq_base_url: "https://stooq.com/q/d/l/"
+
+paths:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+
+features:
+  return_lags: [1, 5, 20]
+  ma_windows: [10, 20, 50]
+  vol_windows: [10, 20]
+  rsi_window: 14
+
+processing:
+  drop_missing_ohlc: true
+  enforce_business_days: false
